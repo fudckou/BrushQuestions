@@ -1,0 +1,123 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#173f35"><title>质量管理 · 刷题训练</title><style>
+:root{--green:#176b52;--dark:#173f35;--mint:#eaf5ef;--bg:#f4f7f5;--ink:#1c2924;--muted:#718078;--line:#e3ebe6;--red:#c34e45;--gold:#b27b21}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}button,select{font:inherit}button{cursor:pointer}.app{max-width:760px;margin:auto;min-height:100vh;padding-bottom:35px}.hero{background:linear-gradient(135deg,#173f35,#26785d);color:#fff;padding:27px 20px 24px;border-radius:0 0 25px 25px}.topline{display:flex;justify-content:space-between;align-items:center;font-size:12px;opacity:.85}.hero h1{font-size:25px;margin:18px 0 5px}.hero p{margin:0;color:#d8ebe2;font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:22px}.stat{background:#ffffff18;border:1px solid #ffffff20;border-radius:13px;padding:11px}.stat b{display:block;font-size:20px}.stat span{font-size:11px;color:#d8ebe2}.main{padding:17px 15px}.panel,.qcard{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px;margin-bottom:13px;box-shadow:0 4px 14px #173f3508}.section-title{font-weight:750;font-size:15px;margin:0 0 13px}.fieldrow{display:grid;grid-template-columns:1fr 1fr;gap:11px}.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:7px}.field select{width:100%;padding:12px 10px;border:1px solid var(--line);border-radius:11px;background:#fbfdfb;color:var(--ink)}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:#fff;padding:9px 12px;border-radius:20px;font-size:12px;color:#53645b}.chip.active{background:var(--mint);border-color:#8fc4aa;color:var(--green);font-weight:700}.primary{border:0;background:var(--green);color:#fff;border-radius:12px;padding:14px 18px;font-weight:700;width:100%;margin-top:15px}.secondary{border:1px solid var(--line);background:#fff;color:var(--dark);border-radius:11px;padding:10px 13px;font-size:13px}.muted{color:var(--muted);font-size:12px;line-height:1.6}.tabs{display:flex;gap:8px;overflow:auto;margin:0 0 14px}.tab{white-space:nowrap;border:0;background:#e9efeb;color:#5e6d65;padding:10px 13px;border-radius:20px;font-size:12px}.tab.active{background:var(--dark);color:#fff}.hidden{display:none!important}.progressline{height:6px;background:#edf1ee;border-radius:9px;overflow:hidden;margin:12px 0}.progressline i{display:block;height:100%;background:#4a9c76;width:0}.qmeta{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.tag{background:var(--mint);color:var(--green);border-radius:8px;padding:5px 8px;font-size:11px;font-weight:700}.qtext{font-size:17px;line-height:1.75;font-weight:650;margin:17px 0}.options{display:grid;gap:9px}.opt{display:flex;align-items:flex-start;gap:10px;text-align:left;width:100%;border:1.5px solid var(--line);border-radius:12px;background:#fff;padding:13px;color:var(--ink);line-height:1.55}.opt .letter{flex:none;width:23px;height:23px;border-radius:7px;background:#f0f4f1;display:grid;place-items:center;font-size:12px;color:#5c6b62}.opt.selected{border-color:#55a17d;background:#f1f8f3}.opt.correct{border-color:#3c9a68;background:#eff9f2}.opt.wrong{border-color:#d46b61;background:#fff4f2}.feedback{margin-top:13px;padding:13px;border-radius:12px;background:#f5f8f6;font-size:13px;line-height:1.65}.feedback.good{background:#eff8f1;color:#236541}.feedback.bad{background:#fff3f1;color:#963f38}.actions{display:flex;gap:9px;margin-top:15px}.actions button{flex:1}.actions .primary{margin:0}.answerbar{display:flex;justify-content:space-between;align-items:center;margin-top:14px}.smalllink{border:0;background:none;color:var(--green);font-size:12px;padding:8px}.result{text-align:center;padding:20px}.score{font-size:48px;font-weight:800;color:var(--green)}.listrow{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.listrow:last-child{border:0}.essay h3{font-size:15px}.essay p{font-size:13px;line-height:1.75;color:#526159}.foot{text-align:center;color:#9aa69f;font-size:11px;padding:10px}
+@media(min-width:600px){.hero{padding:34px 30px}.main{padding:22px 25px}.qcard{padding:23px}.qtext{font-size:19px}}
+</style><link rel="stylesheet" href="/Static/css/Global.css"/><link rel="stylesheet" href="/Web/css/Global.css"/><link rel="stylesheet" href="/Web/css/XYChatGPT.css"/></head><body><div class="app"><header class="hero"><div class="topline"><span>QUALITY MANAGEMENT</span><span>学习 · 练习 · 巩固</span></div><h1>质量管理刷题训练</h1><p>把知识点练熟，把错题变成得分点。</p><div class="stats"><div class="stat"><b id="totalStat">57</b><span>题库题目</span></div><div class="stat"><b id="doneStat">0</b><span>累计答题</span></div><div class="stat"><b id="accuracyStat">—</b><span>累计正确率</span></div></div></header><main class="main">
+<section id="home"><div class="panel"><h2 class="section-title">开始一次练习</h2><div class="fieldrow"><div class="field"><label>本次题量</label><select id="count"><option value="10">10 题</option><option value="20">20 题</option><option value="30">30 题</option><option value="50">50 题</option><option value="all">全部题目</option></select></div><div class="field"><label>出题顺序</label><select id="order"><option value="seq">按题库顺序</option><option value="random">随机打乱</option></select></div></div><div style="height:15px"></div><div class="field"><label>练习范围</label><div class="chips" id="scope"><button class="chip active" data-scope="all">全部题型</button><button class="chip" data-scope="判断题">判断题</button><button class="chip" data-scope="多项选择题">多项选择题</button><button class="chip" data-scope="单项选择题">单项选择题</button></div></div><button class="primary" id="start">开始刷题 →</button></div>
+<div class="panel"><h2 class="section-title">我的练习</h2><div class="listrow"><span>错题本</span><b id="wrongCount">0 题</b></div><div class="listrow"><span>已掌握 / 累计答题</span><b id="masterCount">0 / 0</b></div><div class="actions"><button class="secondary" id="reviewWrong">重做错题</button><button class="secondary" id="reset">清空练习记录</button></div></div>
+<div class="panel essay"><h2 class="section-title">题库附加内容</h2><p>原文件还包含解答题知识点与一道可靠性计算题。它们保留在下方，方便复习；由于原文件未提供完整客观题答案表，部分判断题答案依据题库表述整理，建议对照教材核实。</p><button class="secondary" id="showEssay">查看解答题与计算题</button><div id="essayContent" class="hidden"><h3>可能解答题知识点</h3><p><b>1. GB/T 4091 判异准则（至少四种）：</b>1个点落在A区以外；连续9点落在中心线同一侧；连续6点递增或递减；连续14点交替上下。</p><p><b>2. 质量成本三区域：</b>区域I改进区：故障成本占比高、预防成本低，应加大预防投入；区域II最适宜区：损失与预防大致相当，维持现状；区域III过剩区：预防成本占比高、故障成本低，可适当削减鉴定和预防投入。目标是向质量成本曲线最低点靠拢。原文“故障成本270%”疑似排版/OCR错误。</p><p><b>3. 排列图：</b>按频次或损失金额降序排列并计算累计频率，依据“关键的少数、次要的多数”寻找主要改进方向，又称帕累托图。</p><p><b>4. 内部顾客：</b>组织内部相互服务的对象，例如下一道工序是上一道工序的顾客。</p><p><b>5. 质量管理体系：</b>组织建立质量方针和质量目标以及实现这些目标的相互关联或相互作用的一组要素。</p><p><b>顾客满意度：</b>顾客对其要求已被满足程度的感受。</p><h3>可靠性计算题</h3><p>三个单元串联：系统可靠度 R = R₁ × R₂ × R₃。</p><p>单元2改为两套可靠度均为0.95的并联冗余：R₂′ = 1 − (1 − 0.95)² = 0.9975；新系统可靠度 R′ = R₁ × 0.9975 × R₃。</p><p>并联结构只要至少一套正常工作，组合就能工作；两套同时失效的概率为0.05²=0.0025，因此可靠度高于单套。</p></div></div></section>
+<section id="quiz" class="hidden"><div class="tabs"><button class="tab active" id="tabCurrent">正在答题</button><button class="tab" id="tabHome">返回首页</button></div><div class="qcard"><div class="qmeta"><span id="qIndex">第 1 / 10 题</span><span class="tag" id="qType">判断题</span></div><div class="progressline"><i id="progress"></i></div><div class="qtext" id="question"></div><div class="options" id="options"></div><div id="feedback" class="feedback hidden"></div><div class="answerbar"><button class="smalllink" id="skip">暂时跳过</button><span class="muted" id="answeredLabel">未作答</span></div><div class="actions"><button class="secondary" id="prev">上一题</button><button class="primary" id="submit">提交答案</button><button class="primary hidden" id="next">下一题 →</button></div></div></section>
+<section id="result" class="hidden"><div class="panel result"><div class="muted">本次练习完成</div><div class="score" id="score">0%</div><div id="resultText">答题统计</div><div class="stats" style="margin-top:18px"><div class="stat" style="background:#f2f7f3;color:#173f35"><b id="rightN">0</b><span style="color:#718078">答对</span></div><div class="stat" style="background:#f2f7f3;color:#173f35"><b id="wrongN">0</b><span style="color:#718078">答错</span></div><div class="stat" style="background:#f2f7f3;color:#173f35"><b id="skipN">0</b><span style="color:#718078">未答</span></div></div><button class="primary" id="again">再练一次</button><button class="secondary" style="width:100%;margin-top:9px" id="backHome">返回首页</button></div><div class="panel"><h2 class="section-title">本次错题</h2><div id="wrongList"></div></div></section><div class="foot">学习辅助工具 · 答题记录保存在当前设备浏览器</div></main></div>
+<script>
+const Q=[
+['排列图（帕累托图）分析问题的基本依据是“关键的少数、次要的多数”。','判断题',true,'排列图按频次或损失金额排序，帮助识别主要问题。'],
+['卓越绩效模式的核心价值观可用“两个三角”概括，其中“结果三角”以顾客和市场为中心的结果为中心。','判断题',true,'题库原文如此表述。'],
+['若某工序只能监控均值而不能监控离散度，可能造成均值稳定但标准差增大时，仍产生超出规格的不合格品。','判断题',true,'均值受控不代表波动受控，需同时关注过程中心和离散程度。'],
+['过程能力指数 Cp 在 0.67～1.00（三级）时，说明过程能力不足，产品不合格率较高，需采取措施改进。','判断题',true,'题库该条字符有缺损，按“0.67＜Cp＜1.00”理解。'],
+['三次设计的核心环节是参数设计，它利用非线性效应寻找使质量特性波动最小的参数组合。','判断题',true,'参数设计是田口三次设计的重要环节。'],
+['使用 x̄-R 图时，正确的作图顺序是先用 R 图判断离散稳定，再用 x̄ 图判断均值稳定。','判断题',true,'先判断R图，再判断均值图。'],
+['控制图上的控制界限通常依据 3σ 原理确定。','判断题',true,'控制界限通常取中心线上下3倍标准差。'],
+['美国波多里奇国家质量奖设立于1987年。','判断题',true,'题库给出的年份为1987年。'],
+['质量管理体系是组织建立质量方针和质量目标以及实现这些目标的相互关联或相互作用的一组要素的体系。','判断题',true,'与题库前文定义一致。'],
+['“基于数据和信息的分析做出决策”体现的质量管理原则是循证决策。','判断题',true,'循证决策强调基于数据和信息分析。'],
+['AQL 值越小，表明对产品质量的要求越严格。','判断题',true,'可接收质量限越小，质量要求通常越严格。'],
+['FMEA 中 S、O、D 分别表示严重程度、发生频率、探测难易程度。','判断题',true,'S为严重度，O为发生度，D为探测度。'],
+['处理顾客投诉的正确做法是快速响应、真诚致歉、根因纠正、闭环反馈。','判断题',true,'与题库表述一致。'],
+['DMAIC 中 D（定义）阶段的核心任务是识别顾客关键质量特性（CTQ），明确项目问题与目标。','判断题',true,'定义阶段明确问题、目标和顾客需求。'],
+['某制药企业用 x̄-R 图监控装量差异，若 R 图失控而 x̄ 图受控，应优先排查引起离散增大的因素。','判断题',true,'应优先排查混合不均、设备波动、人员差异等波动来源。'],
+['服务质量特性通常包括功能性、经济性、安全性、时间性、舒适性和文明性。','判断题',true,'题库列出的六项服务质量特性。'],
+['朱兰三部曲中，将实际绩效与质量目标对比并采取纠正措施使其保持，属于质量控制。','判断题',true,'质量控制是评价实际绩效并处理偏差。'],
+['SERVQUAL 量表将服务质量维度归纳为有形性、可靠性、响应性、保证性和移情性。','判断题',true,'五个维度如题库所列。'],
+['排列图法中“80/20规律”是指约80%的质量问题由约20%的原因引起。','判断题',true,'这是关键少数原则的常见概括。'],
+['浴盆曲线中故障率最低且近似恒定的阶段是偶然（随机）故障期。','判断题',true,'随机故障期故障率相对稳定。'],
+['全面质量管理的“三全”是指全员、全过程、全组织（全方位）。','判断题',true,'题库采用全员、全过程、全组织的表述。'],
+['当预防成本占比≥50%、故障成本占比＜40%时，企业处于质量成本区域III（过剩区）。','判断题',true,'题库给出的区域III判据。'],
+['FTY（一次合格率/直通率）是指一次性通过全部工序检验而不返工返修的产品比率。','判断题',true,'FTY衡量一次通过全部工序的比例。'],
+['质量改进取得成效后，应将有效对策纳入标准并实施控制，以防止问题复发。','判断题',true,'将改进成果标准化并维持。'],
+['GB/T 4091规定中，连续9点落在中心线同一侧说明过程分布中心可能发生偏移。','判断题',true,'属于判异准则之一。'],
+['OC曲线表示接收概率 L(p) 随批质量 p 变化的曲线。','判断题',true,'OC曲线描述批质量与接收概率的关系。'],
+['产品（服务）认证针对特定产品符合标准，体系认证针对组织质量管理体系符合标准要求。','判断题',true,'两类认证的对象不同。'],
+['朱兰提出的质量管理三部曲是质量策划、质量控制、质量改进。','判断题',true,'三部曲的三个组成部分。'],
+['AQL（可接收质量限）是认为可以接受的连续交验批的过程平均不合格率上限。','判断题',true,'按题库定义理解。'],
+['CRM既是一种以顾客为中心的经营理念，也是一套管理软件与信息技术系统。','判断题',true,'CRM兼具管理理念和技术系统属性。'],
+['GB/T 2828.1中，放宽检验转回正常检验的条件包括出现1批不合格或附条件合格、生产不正常或质量部门认为必要时。','判断题',true,'按题库原文整理，具体转移规则应以标准原文为准。'],
+['分区法的基本思想是把收集的数据按不同来源分层比较，找出差异及其原因。','判断题',true,'分区/分层分析用于比较不同来源的数据。'],
+['实施CRM的核心目的在于识别、获取、保留和增值顾客，实现顾客价值与企业价值双赢。','判断题',true,'与题库表述一致。'],
+['质量屋的“天花板”填写的是工程特性（技术指标/设计要求）。','判断题',true,'质量屋顶部用于表示工程特性之间的相关关系；题库简化表述为工程特性。'],
+['DMAIC中C（控制）阶段的目的是将改进成果固化，通过控制计划、控制图等维持改进后的过程水平。','判断题',true,'控制阶段负责维持改进成果。'],
+['质量成本包括预防成本、鉴定成本、内部故障成本、外部故障成本。','判断题',true,'质量成本四大类。'],
+['世界三大质量奖包括日本戴明奖、美国波多里奇国家质量奖、欧洲EFQM卓越奖。','判断题',true,'题库列出三项及对应设立年份。'],
+['GB/T 19580卓越绩效评价准则的七大类目包括领导、战略、顾客与市场、过程管理等。','判断题',true,'题库只列举部分类目，表述为“包括”，因此判断为正确。'],
+['关于质量成本三区域判据，以下哪些说法符合题库？','多项选择题',['A','B','C'],'区域I：故障成本占比高、预防成本低，应加大预防投入；区域II：损失与预防大致相当，维持现状；区域III：预防成本高、故障成本低，适当削减鉴定和预防投入。',['区域I：故障成本占比高、预防成本低，应加大预防投入','区域II：损失与预防大致相当，应维持现状','区域III：预防成本占比≥50%、故障成本＜40%，适当削减鉴定和预防投入','三个区域都应持续大幅增加预防成本']],
+['关于克劳士比零缺陷理论，以下哪些属于其基本原则？','多项选择题',['A','B','C','D'],'质量即符合要求；质量产生于预防；工作标准是零缺陷；以不符合要求的代价衡量质量。',['质量即符合预先的要求','质量产生于预防','质量的工作准则是零缺陷','以不符合要求的代价衡量质量']],
+['质量管理体系文件的四个层级包括哪些？','多项选择题',['A','B','C','D'],'题库列出的四个层级为质量手册、程序文件、作业指导书、质量记录。',['质量手册','程序文件','作业指导书','质量记录']],
+['计数一次抽样方案的构成要素包括哪些？','多项选择题',['A','B','C'],'样本量n、合格判定数Ac、不合格判定数Re。',['样本量 n','合格判定数 Ac','不合格判定数 Re','过程均值 μ']],
+['关于质量控制与质量保证，以下哪些说法正确？','多项选择题',['A','B','C','D'],'质量控制旨在满足质量要求；质量保证提供满足要求的信任；质量控制不能取代质量保证；二者关注点不同。',['质量控制是作业技术及其活动的总称，目的是满足质量要求','质量保证致力于提供质量要求会得到满足的信任','质量控制可以完全取代质量保证','质量控制与质量保证关注点不同']],
+['顾客需求按重要性分层包括哪些？','多项选择题',['A','B','C'],'基本（必然）需求、期望（满意）需求、欣喜（兴奋）需求。',['期望（满意）需求','欣喜（兴奋）需求','基本（必然）需求','随机需求']],
+['质量管理新七种工具中，题库明确列出的有哪几项？','多项选择题',['A','B','C'],'题库列出亲和图（KJ法）、关联图、系统图（树图）。',['亲和图（KJ法）','关联图','系统图（树图）','控制图']],
+['质量是一组固有特性满足要求的程度；“特性是不能定量”且价格不是产品的固有质量特性。','判断题',false,'题库该句包含错误表述：质量特性可以是定量或定性的；价格通常不属于产品固有质量特性。'],
+['x̄-R图中，x̄图监控过程均值的变化，R图监控过程离散程度的变化。','判断题',true,'x̄图监控中心位置，R图监控波动。'],
+['田口损失函数 L=K(Y−m)²表明质量特性偏离目标值即产生损失。','判断题',true,'损失随偏离目标值的平方增加。'],
+['抽样检验是通过检验部分单位产品对整批产品的质量状况作出判断。','判断题',true,'抽取样本并据此推断批质量。'],
+['因果图可用于分析质量特性与其潜在原因之间的因果关系。','判断题',true,'因果图用于系统梳理潜在原因。'],
+['OC曲线的纵坐标是接收概率。','判断题',true,'横轴通常为批质量水平，纵轴为接收概率。'],
+['质量控制的核心是把实际绩效与质量目标对比并纠正偏差，使过程保持受控。','判断题',true,'与质量控制的定义一致。'],
+['绿带通常为兼职参加六西格玛项目的人员，在本职岗位实施较小规模改进项目。','判断题',true,'绿带通常兼职参与改进项目。'],
+['散布图用于分析两个变量之间的相关关系。','判断题',true,'散布图展示两个变量的相关趋势。'],
+['α是把合格批误判为不合格批的概率。','判断题',true,'α为生产方风险，即错拒风险。'],
+['FTY是一次性通过全部工序检验而不返工返修的比率。','判断题',true,'与第23题含义相同。'],
+['绘制因果图时，不能针对多个质量特性同时展开，通常从人、机、料、法、环、测等方面追查原因。','判断题',true,'按题库原文归纳；实际分析应围绕明确的质量特性展开。']
+];
+// 第二版题目增强：加入反向表述，避免判断题答案单一；错误题明确给出应改正的关键词。
+const falseEdits={
+  1:['卓越绩效模式的“结果三角”只以企业内部财务结果为中心，与顾客和市场结果无关。','正确关键词：结果应关注顾客与市场以及组织的综合绩效结果，不能说“只以企业内部财务结果为中心”。'],
+  4:['田口三次设计的核心环节是系统设计，参数设计并不是其中的重要环节。','正确关键词：参数设计是田口三次设计的核心环节之一。'],
+  7:['美国波多里奇国家质量奖设立于1988年。','正确关键词：1987年。'],
+  10:['AQL 值越大，表明对产品质量的要求越严格。','正确关键词：AQL值越小，质量要求通常越严格。'],
+  11:['FMEA 中 S、O、D 分别表示发生频率、严重程度、探测难易程度。','正确关键词：S＝严重程度；O＝发生频率；D＝探测难易程度。'],
+  13:['DMAIC 中 D（定义）阶段的核心任务是制定控制计划并长期维持改进成果。','正确关键词：D＝定义，识别顾客CTQ、明确项目问题与目标；维持成果属于C（控制）阶段。'],
+  15:['服务质量特性通常包括功能性、经济性、安全性、时间性、舒适性和耐久性。','正确关键词：文明性，而不是“耐久性”。'],
+  18:['排列图法中“80/20规律”是指约20%的质量问题由约80%的原因引起。','正确关键词：约80%的质量问题通常由约20%的主要原因引起。'],
+  20:['全面质量管理的“三全”是指全员、全过程、全设备。','正确关键词：全员、全过程、全组织（或全方位），不是“全设备”。'],
+  21:['当预防成本占比低于10%、故障成本占比低于40%时，企业处于质量成本区域III（过剩区）。','正确关键词：区域III的题库判据为预防成本占比≥50%、故障成本占比＜40%。'],
+  24:['GB/T 4091规定中，连续6点落在中心线同一侧说明过程分布中心发生偏移。','正确关键词：连续9点落在中心线同一侧；连续6点递增或递减是趋势准则。'],
+  25:['OC曲线表示批质量 p 随接收概率 L(p) 变化的曲线，纵坐标是批质量。','正确关键词：OC曲线的纵坐标是接收概率L(p)，横坐标是批质量水平p。'],
+  26:['产品认证针对组织质量管理体系，体系认证针对某一特定产品是否符合标准。','正确关键词：产品认证针对特定产品；体系认证针对组织质量管理体系。'],
+  29:['CRM的核心是以产品为中心，主要用于降低与顾客沟通的次数。','正确关键词：以顾客为中心，识别、获取、保留和增值顾客。'],
+  33:['质量屋的“天花板”填写顾客需求，工程特性填写在质量屋左侧。','正确关键词：题库将“天花板”对应工程特性（技术指标/设计要求）。'],
+  34:['DMAIC中 C（控制）阶段的目的是重新定义项目范围、识别顾客需求。','正确关键词：C＝控制，通过控制计划、控制图等维持改进成果。'],
+  45:['质量特性只能定量描述，不能用定性方式描述。','正确关键词：质量特性可以是定量的，也可以是定性的；价格通常不是产品固有质量特性。'],
+  46:['x̄-R图中，x̄图监控过程离散程度，R图监控过程均值变化。','正确关键词：x̄图监控过程均值；R图监控过程离散程度。'],
+  48:['抽样检验必须检验整批产品的每一个单位，才能判断整批质量。','正确关键词：检验部分样本单位，并据此对整批产品质量作出判断。'],
+  50:['OC曲线的纵坐标是拒收概率，横坐标是接收概率。','正确关键词：纵坐标为接收概率；横坐标为批质量水平。'],
+  52:['绿带通常是全职脱产领导公司级六西格玛项目的人员。','正确关键词：绿带通常兼职参与，在本职岗位实施较小规模改进项目。'],
+  54:['α是把不合格批误判为合格批的概率。','正确关键词：α是把合格批误判为不合格批的概率（生产方风险/错拒风险）。'],
+  56:['绘制因果图时，应同时把多个互不相关的质量特性放在同一张图中作为鱼头。','正确关键词：通常围绕一个明确的质量特性（结果）展开原因分析，再从人、机、料、法、环、测等方面追查。']
+};
+for (const [k,v] of Object.entries(falseEdits)) { Q[+k][0]=v[0]; Q[+k][2]=false; Q[+k][3]=v[1]+' '+Q[+k][3]; }
+// 多选题加入干扰项并改变正确选项位置；每题正确项数量不同，不再固定为ABC/ABCD。
+const multiLayouts={
+  38:{order:[3,0,4,2,1],extra:['区域II应立即停止全部质量活动','区域I应优先加大预防投入'],correct:[0,1,2]},
+  39:{order:[4,1,3,0,5,2],extra:['质量问题主要依靠最终检验发现','质量目标是允许一定数量缺陷'],correct:[0,1,2,3]},
+  40:{order:[2,4,0,3,1,5],extra:['顾客满意度报告','年度经营计划'],correct:[0,1,2,3]},
+  41:{order:[3,1,4,0,2],extra:['过程标准差 σ','检验员人数'],correct:[0,1,2]},
+  42:{order:[2,4,1,3,0,5],extra:['质量保证可以完全取代质量控制','质量控制只负责编写质量手册'],correct:[0,1,3]},
+  43:{order:[3,1,0,4,2],extra:['法规强制需求','企业内部需求'],correct:[0,1,2]},
+  44:{order:[2,4,0,3,1],extra:['直方图','控制图'],correct:[0,1,2]}
+};
+for (const [key,cfg] of Object.entries(multiLayouts)) {
+  const q=Q[+key], original=q[4].slice();
+  const all=original.concat(cfg.extra);
+  q[4]=cfg.order.map(i=>all[i]);
+  q[2]=cfg.correct.map(i=>String.fromCharCode(65+q[4].indexOf(all[i]))).sort();
+  q[3]+=' 请注意辨别概念边界，干扰项为相近但不符合题库表述的说法。';
+}
+let scope='all',session=[],idx=0,answers={},submitted={},wrongSet=new Set(JSON.parse(localStorage.getItem('qm_wrong')||'[]')),stats=JSON.parse(localStorage.getItem('qm_stats')||'{"done":0,"right":0,"master":[]}');
+const $=id=>document.getElementById(id);function save(){localStorage.setItem('qm_wrong',JSON.stringify([...wrongSet]));localStorage.setItem('qm_stats',JSON.stringify(stats));updateStats()};function updateStats(){$('totalStat').textContent=Q.length;$('doneStat').textContent=stats.done;$('accuracyStat').textContent=stats.done?Math.round(stats.right/stats.done*100)+'%':'—';$('wrongCount').textContent=wrongSet.size+' 题';$('masterCount').textContent=stats.master.length+' / '+stats.done}
+document.querySelectorAll('#scope .chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('#scope .chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');scope=b.dataset.scope});function begin(list){session=list;idx=0;answers={};submitted={};$('home').classList.add('hidden');$('result').classList.add('hidden');$('quiz').classList.remove('hidden');render()}
+$('start').onclick=()=>{let ids=Q.map((q,i)=>i).filter(i=>scope==='all'||Q[i][1]===scope);if($('order').value==='random')ids.sort(()=>Math.random()-.5);let n=$('count').value==='all'?ids.length:+$('count').value;begin(ids.slice(0,n))};$('reviewWrong').onclick=()=>{let ids=[...wrongSet].filter(i=>i>=0&&i<Q.length);if(!ids.length){alert('错题本还是空的，继续加油！');return}begin(ids)};
+function render(){let qi=session[idx],q=Q[qi],type=q[1];$('qIndex').textContent=`第 ${idx+1} / ${session.length} 题`;$('qType').textContent=type;$('question').textContent=q[0];$('progress').style.width=((idx+1)/session.length*100)+'%';$('options').innerHTML='';let opts=type==='判断题'?['正确','错误']:q[4];opts.forEach((o,j)=>{let key=type==='判断题'?String(j===0):String.fromCharCode(65+j);let btn=document.createElement('button');btn.className='opt';if((Array.isArray(answers[qi])?answers[qi].includes(key):answers[qi]===key))btn.classList.add('selected');btn.innerHTML=`<span class="letter">${type==='判断题'?(j===0?'✓':'×'):key}</span><span>${o}</span>`;btn.onclick=()=>choose(qi,key,type);$('options').appendChild(btn)});$('feedback').classList.add('hidden');$('feedback').textContent='';$('answeredLabel').textContent=submitted[qi]?'已提交':answers[qi]?'已选择':'未作答';$('submit').classList.toggle('hidden',!!submitted[qi]);$('next').classList.toggle('hidden',!submitted[qi]);$('prev').disabled=idx===0;$('prev').style.opacity=idx===0?.4:1;if(submitted[qi])showFeedback(qi)}
+function choose(qi,key,type){if(submitted[qi])return;if(type==='多项选择题'){let a=answers[qi]||[];answers[qi]=a.includes(key)?a.filter(x=>x!==key):[...a,key].sort()}else answers[qi]=key;renderOptionsOnly()};function renderOptionsOnly(){let qi=session[idx],q=Q[qi];[...$('options').children].forEach((b,j)=>{let k=q[1]==='判断题'?String(j===0):String.fromCharCode(65+j);b.classList.toggle('selected',Array.isArray(answers[qi])?answers[qi].includes(k):answers[qi]===k)}) ;$('answeredLabel').textContent='已选择'}
+function isRight(qi){let q=Q[qi],a=answers[qi],correct=q[2];if(a===undefined)return false;if(q[1]==='多项选择题')return Array.isArray(a)&&a.length===correct.length&&correct.every(x=>a.includes(x));return a===String(correct)}function showFeedback(qi){let q=Q[qi],right=isRight(qi),f=$('feedback');f.className='feedback '+(right?'good':'bad');let ans=q[1]==='判断题'?(q[2]?'正确':'错误'):(q[2].join('、')+'（'+q[2].map(k=>q[4][k.charCodeAt(0)-65]).join('；')+'）');f.innerHTML=`<b>${right?'回答正确 ✓':'回答错误 ✕'}</b><br>参考答案：${ans}<br>${q[3]}`;[...$('options').children].forEach((b,j)=>{let key=q[1]==='判断题'?String(j===0):String.fromCharCode(65+j),good=q[1]==='判断题'?key===String(q[2]):q[2].includes(key);if(good)b.classList.add('correct');if(!good&&((Array.isArray(answers[qi])&&answers[qi].includes(key))||answers[qi]===key))b.classList.add('wrong')})}
+$('submit').onclick=()=>{let qi=session[idx];if(answers[qi]===undefined||(Array.isArray(answers[qi])&&!answers[qi].length)){alert('请先选择答案，或点击“暂时跳过”。');return}submitted[qi]=true;stats.done++;if(isRight(qi)){stats.right++;stats.master=[...new Set([...stats.master,qi])];wrongSet.delete(qi)}else{wrongSet.add(qi);stats.master=stats.master.filter(x=>x!==qi)}save();render()};$('next').onclick=()=>{if(idx<session.length-1){idx++;render()}else finish()};$('prev').onclick=()=>{if(idx>0){idx--;render()}};$('skip').onclick=()=>{if(idx<session.length-1){idx++;render()}else finish()};function finish(){let right=session.filter(i=>submitted[i]&&isRight(i)).length,wrong=session.filter(i=>submitted[i]&&!isRight(i)).length,skip=session.length-right-wrong;$('quiz').classList.add('hidden');$('result').classList.remove('hidden');$('score').textContent=Math.round(right/session.length*100)+'%';$('resultText').textContent=`共 ${session.length} 题 · 已完成 ${right+wrong} 题`;$('rightN').textContent=right;$('wrongN').textContent=wrong;$('skipN').textContent=skip;let list=session.filter(i=>submitted[i]&&!isRight(i));$('wrongList').innerHTML=list.length?list.map(i=>`<div class="listrow"><span>${Q[i][0]}</span><b style="color:#bd5148">错</b></div>`).join(''):'<p class="muted">本次没有错题，做得不错！</p>';updateStats()}
+$('tabHome').onclick=$('backHome').onclick=()=>{$('quiz').classList.add('hidden');$('result').classList.add('hidden');$('home').classList.remove('hidden')};$('again').onclick=()=>begin(session);$('reset').onclick=()=>{if(confirm('确定清空本设备上的答题统计和错题记录吗？')){wrongSet.clear();stats={done:0,right:0,master:[]};save()}};$('showEssay').onclick=()=>{$('essayContent').classList.toggle('hidden');$('showEssay').textContent=$('essayContent').classList.contains('hidden')?'查看解答题与计算题':'收起附加内容'};updateStats();
+</script><script src="/Static/js/jquery.js"></script><script src="/Static/js/Global.js"></script><script src="/Web/js/Global.js"></script><script src="/Web/js/XYChatGPT.js"></script></body></html>
